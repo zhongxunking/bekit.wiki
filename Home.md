@@ -1,10 +1,10 @@
 # 简介
 本框架致力于解决在应用开发中公共性问题，规范开发者代码，节省开发者时间，让开发者把更多精力放在自己的业务上。目前已完成“事件总线”、“流程引擎”、“服务引擎”功能模块。
-> 注意：本框架已经上传到[maven中央库](https://search.maven.org/#search%7Cga%7C1%7Corg.bekit)
+> 环境要求
+> * jdk1.8
+> * Spring 4.2及以上
 
-# 环境要求
-* jdk1.8
-* Spring 4.2及以上
+> 注意：本框架已经上传到[maven中央库](https://search.maven.org/#search%7Cga%7C1%7Corg.bekit)
 
 # 文档
 * [事件总线](https://github.com/zhongxunking/bekit/wiki/%E4%BA%8B%E4%BB%B6%E6%80%BB%E7%BA%BF)
